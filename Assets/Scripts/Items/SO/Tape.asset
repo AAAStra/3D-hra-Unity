@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15dd003d2a19f4945b3d154622a7e50e, type: 3}
+  m_Name: Tape
+  m_EditorClassIdentifier: 
+  ItemName: "\u0421\u043A\u043E\u0442\u0447"
+  ItemIcon: {fileID: 21300000, guid: 55a8b8edd53bbbf4187a88ef0c04433e, type: 3}
+  ItemsInStack: 15
+  ItemType: 0
+  EquippedName: 
+  ItemObject: {fileID: 8916233221171085064, guid: 59505cd69c1b5ea43a6d9e6e7a4d7397, type: 3}
+  SellCost: 15
+  BuyCost: 20
+  ItemModifier: 0

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65c8e58f540e46c4dad16cf283c93756, type: 3}
+  m_Name: Dialog1
+  m_EditorClassIdentifier: 
+  Name: Miranda
+  Texts:
+  - 'Girl, what are you doing here? '
+  - And, you know? That's disrecpectful, when you standing next to a person an did/t
+    even say Hello.
+  - Anyway, I think you can make amends
+  - See that girl behind me? She needs some medicine. When you find some, come back
+    to me
+  AnimInd: 00000000010000000000000001000000

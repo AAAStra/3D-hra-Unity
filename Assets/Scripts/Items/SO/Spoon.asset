@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15dd003d2a19f4945b3d154622a7e50e, type: 3}
+  m_Name: Spoon
+  m_EditorClassIdentifier: 
+  ItemName: "\u041B\u043E\u0436\u043A\u0430"
+  ItemIcon: {fileID: 0}
+  ItemsInStack: 5
+  ItemType: 0
+  EquippedName: 
+  ItemObject: {fileID: 5701418019541139582, guid: 9257665c6f83eab42a3ab984fc01a50a, type: 3}
+  SellCost: 25
+  BuyCost: 30
+  ItemModifier: 0

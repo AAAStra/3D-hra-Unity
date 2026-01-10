@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15dd003d2a19f4945b3d154622a7e50e, type: 3}
+  m_Name: Mushroom2
+  m_EditorClassIdentifier: 
+  ItemName: "\u0413\u0440\u0438\u0431"
+  ItemIcon: {fileID: 0}
+  ItemsInStack: 20
+  ItemType: 1
+  EquippedName: 
+  ItemObject: {fileID: 4544592035344250052, guid: ce51f86646b64494e95ce03e79482317, type: 3}
+  SellCost: 15
+  BuyCost: 20
+  ItemModifier: 10

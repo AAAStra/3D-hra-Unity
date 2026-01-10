@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb6a071d834452246b452bb94cd39b91, type: 3}
+  m_Name: lapata
+  m_EditorClassIdentifier: 
+  CraftCount: 1
+  CraftedItem: {fileID: 11400000, guid: 080abda9348ad114da8fe695938a3524, type: 2}
+  Items:
+  - {fileID: 11400000, guid: f0e1d249bdfb5f047a20cef1a7a01d4b, type: 2}
+  - {fileID: 11400000, guid: 2e1a5c679f3270d4f8e99df1b1835ee7, type: 2}
+  - {fileID: 11400000, guid: 9a82b116196db1b43a0e60e4957a528b, type: 2}
+  ItemsCount: 010000000100000002000000
