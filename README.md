@@ -3,6 +3,3 @@ Tento projekt slouží pro procvičování práce s
 
 Některé použité materiály byly převzaty z
 otevřených zdrojů (open-source). 
-
-Hlavní kód se nachází ve větvi **master**
-v souboru **main.py**.
